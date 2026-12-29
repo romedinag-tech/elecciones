@@ -1,5 +1,5 @@
 // Explorador territorial electoral — workbench: nivel → unidad → módulos. Elección elegida DENTRO de cada módulo.
-const V='106';
+const V='107';
 // ---- tema claro/oscuro ----
 try{ if(localStorage.getItem('elec_theme')==='dark') document.documentElement.setAttribute('data-theme','dark'); }catch(e){}
 function isDark(){ return document.documentElement.getAttribute('data-theme')==='dark'; }
@@ -310,15 +310,15 @@ function renderCbody(){ const o=(KPI[level]||{})[unitId]; const p=document.getEl
      (oblig.length? `<div class="ksub">Participación desde el voto obligatorio (2022→)</div>${partSpark(oblig)}`:'')+`</div>`;
   h+=`<div class="kblock"><div class="kbt-h">Composición del electorado y población</div><div class="kgrid">`+
      card(fmtP(o.pct_muj),'Mujeres','del electorado')+card(fmtP(o.pct_ext),'Extranjeros','electores no chilenos')+`</div>`+
-     `<div class="ksub">Distribución etaria del electorado</div>`+bars([['18–29',o.pct_a1829,'#4A80C0'],['30–44',o.pct_a3044,'#6f9fd0'],['45–59',o.pct_a4559,'#9aa0a6'],['60+',o.pct_a60,'#C55A11']])+
+     `<div class="ksub">Edad de quienes votaron</div>`+bars([['18–29',o.pct_a1829,'#4A80C0'],['30–39',o.pct_a3039,'#6f9fd0'],['40–49',o.pct_a4049,'#8fa9c4'],['50–59',o.pct_a5059,'#9aa0a6'],['60+',o.pct_a60,'#C55A11']])+
      (o.pct_rural!=null?`<div class="ksub">Población urbana / rural (Censo 2024)</div>`+bars([['Urbana',100-o.pct_rural,'#4A80C0'],['Rural',o.pct_rural,'#3F8E86']]):'')+`</div>`;
   h+=partGrupoBlock();   // participación (turnout) por grupo demográfico — capacidad nueva (padrón habilitado SAIP)
   h+=`<div class="kblock"><div class="kbt-h">Demografía y territorio <span>· Censo 2024</span></div><div class="kgrid">`+
      card(fmtN(o.pob_2024),'Población',o.var_pct!=null?`${o.var_pct>0?'+':''}${fmtD(o.var_pct)}% vs 2017`:'')+
      card(fmtD(o.dens_hab_ha),'Densidad','hab/ha')+card(fmtP(o.pct_60mas),'60 años y más','población')+card(fmtP(o.pct_inmig),'Inmigrantes','población')+`</div></div>`;
   h+=`<div class="kblock"><div class="kbt-h">Socioeconómico <span>· Censo / CASEN</span></div><div class="kgrid">`+
-     card(o.casen_ing_pc?('$'+fmtN(o.casen_ing_pc)):'—','Ingreso per cápita','hogar, CASEN')+card(fmtP(o.casen_pobreza_pct),'Pobreza','multidimensional')+
-     card(fmtD(o.escol),'Escolaridad','años promedio')+card(o.nse_label||'—','Nivel socioeconómico','grupo modal')+card(fmtP(o.pct_activa),'Ocupación','pob. económ. activa')+`</div>`+
+     card(o.casen_ing_pc?('$'+fmtN(o.casen_ing_pc)):'—','Ingreso per cápita','hogar, CASEN')+card(fmtP(o.casen_pobreza_pct),'Pobreza','por ingresos, CASEN')+
+     card(fmtD(o.escol),'Escolaridad','años promedio')+card(o.nse_label||'—','Nivel socioeconómico','grupo modal')+card(fmtP(o.pct_activa),'Al trabajo a pie o en bici','de quienes trabajan fuera de casa')+`</div>`+
      (o.esc_basica!=null?`<div class="ksub">Nivel educacional (población 25+ años)</div>`+bars([['Básica',o.esc_basica,'#C55A11'],['Media',o.esc_media,'#9aa0a6'],['Técnica',o.esc_tecnica,'#6f9fd0'],['Profesional',o.esc_prof,'#4A80C0']]):'')+`</div>`;
   h+=autoridad(o);
   h+=`</div><div class="c-foot">Nivel <b>${lvlLbl}</b> · ${fmtN(o.pob_2024)} habitantes. Composición del electorado según quienes votaron; demografía y educación del Censo 2024; ingreso/pobreza de CASEN.</div></div>`;
@@ -1404,7 +1404,7 @@ function stackSVG(pts){ const W=560,H=180,mL=40,mR=14,mT=12,mB=26; const iw=W-mL
 // =================== MÓDULO Drivers (qué explica el voto) ===================
 const DRV=[{k:'escol',lbl:'Escolaridad'},{k:'casen_ing_pc',lbl:'Ingreso p/cápita'},{k:'casen_pobreza_pct',lbl:'Pobreza %'},
   {k:'pct_terciaria',lbl:'Educ. superior %'},{k:'pct_inmig',lbl:'Inmigrantes %'},{k:'pct_60mas',lbl:'60+ años %'},
-  {k:'pct_a1829',lbl:'Jóvenes 18-29 %'},{k:'nse_score',lbl:'NSE (score)'},{k:'dens_hab_ha',lbl:'Densidad'},{k:'pct_activa',lbl:'Ocupación %'}];
+  {k:'pct_a1829',lbl:'Jóvenes 18-29 %'},{k:'nse_score',lbl:'NSE (score)'},{k:'dens_hab_ha',lbl:'Densidad'},{k:'pct_activa',lbl:'A pie o bici %'}];
 const ROUT=[{k:'netpos',lbl:'Balance derecha − izquierda (pp)'},{k:'eje',lbl:'Eje izquierda–derecha (0–10)'},{k:'part',lbl:'Participación (%)'}];
 const REGK=['escol','casen_ing_pc','casen_pobreza_pct','pct_inmig','pct_60mas','pct_a1829','dens_hab_ha','pct_activa']; // subconjunto no redundante para OLS
 let VECINOS=null, rout='netpos', rdrv=null;
