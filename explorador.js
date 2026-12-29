@@ -1,5 +1,5 @@
 // Explorador territorial electoral — workbench: nivel → unidad → módulos. Elección elegida DENTRO de cada módulo.
-const V='107';
+const V='108';
 // ---- tema claro/oscuro ----
 try{ if(localStorage.getItem('elec_theme')==='dark') document.documentElement.setAttribute('data-theme','dark'); }catch(e){}
 function isDark(){ return document.documentElement.getAttribute('data-theme')==='dark'; }
@@ -1358,7 +1358,7 @@ function drawTendCharts(ser){ const box=document.getElementById('td-charts'); if
       <th>Año</th><th>Particip.</th><th>Eje</th><th>N.E. cand.</th><th>Volatilidad</th></tr></thead><tbody>`;
   h+=pts.map(p=>`<tr><td>${p.y}</td><td>${p.part==null?'—':p.part+'%'}</td><td>${p.eje==null?'—':p.eje}</td>
       <td>${p.nep==null?'—':p.nep}</td><td>${p.vol==null?'—':p.vol}</td></tr>`).join('');
-  h+=`</tbody></table><div class="td-foot">Volatilidad de Pedersen (sobre bloques) respecto de la elección anterior del mismo tipo. N.E. = número efectivo (Laakso-Taagepera).</div></div>`;
+  h+=`</tbody></table><div class="td-foot">Volatilidad de Pedersen por sector (izquierda, centro, derecha y populista) contra la elección anterior del mismo cargo y vuelta; en el Senado, la de ocho años antes. N.E. = número efectivo (Laakso-Taagepera).</div></div>`;
   box.innerHTML=h;
 }
 function firstObl(pts){ for(const p of pts) if(+p.y>=2022) return p.y; return null; }

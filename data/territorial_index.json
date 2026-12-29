@@ -88,7 +88,7 @@
 "label": "Plebiscito",
 "tipo": "Plebiscito",
 "has_local": true,
-"n_cand": 4
+"n_cand": 2
 },
 "2021-05_alcaldes": {
 "eleccion": "2021-05_alcaldes",
@@ -172,7 +172,7 @@
 "label": "Plebiscito salida",
 "tipo": "Plebiscito",
 "has_local": true,
-"n_cand": 4
+"n_cand": 2
 },
 "2023-05_consejo_generales": {
 "eleccion": "2023-05_consejo_generales",
@@ -193,7 +193,7 @@
 "label": "Plebiscito",
 "tipo": "Plebiscito",
 "has_local": true,
-"n_cand": 4
+"n_cand": 2
 },
 "2024-10_alcaldes": {
 "eleccion": "2024-10_alcaldes",

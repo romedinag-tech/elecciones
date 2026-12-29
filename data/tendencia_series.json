@@ -3,13 +3,13 @@
   {
    "anio": 2013,
    "tipo": "presidencial",
-   "eje_medio": 4.65,
+   "eje_medio": 4.57,
    "bloques": {
-    "Izquierda": 2.81,
-    "Centro-izquierda": 57.69,
+    "Izquierda": 4.05,
+    "Centro-izquierda": 60.04,
+    "Centro": 0.76,
     "Populista/Otro": 10.11,
-    "Derecha": 25.03,
-    "(sin clasificar)": 4.36
+    "Derecha": 25.03
    }
   },
   {
@@ -17,8 +17,8 @@
    "tipo": "presidencial",
    "eje_medio": 5.42,
    "bloques": {
-    "Izquierda": 0.87,
-    "Centro-izquierda": 48.65,
+    "Izquierda": 21.13,
+    "Centro-izquierda": 28.4,
     "Centro": 5.87,
     "Centro-derecha": 36.66,
     "Derecha radical": 7.94
@@ -27,10 +27,10 @@
   {
    "anio": 2021,
    "tipo": "presidencial",
-   "eje_medio": 5.69,
+   "eje_medio": 5.56,
    "bloques": {
-    "Izquierda": 1.46,
-    "Centro-izquierda": 44.95,
+    "Izquierda": 27.15,
+    "Centro-izquierda": 19.26,
     "Populista/Otro": 12.85,
     "Centro-derecha": 12.79,
     "Derecha radical": 27.94
@@ -54,11 +54,11 @@
   {
    "anio": 2013,
    "tipo": "diputados",
-   "eje_medio": 5.26,
+   "eje_medio": 5.16,
    "bloques": {
-    "Izquierda": 9.73,
-    "Centro-izquierda": 34.01,
-    "Centro": 15.55,
+    "Izquierda": 20.95,
+    "Centro-izquierda": 22.79,
+    "Centro": 16.71,
     "Centro-derecha": 14.92,
     "Derecha": 21.31
    }
@@ -66,10 +66,10 @@
   {
    "anio": 2017,
    "tipo": "diputados",
-   "eje_medio": 5.06,
+   "eje_medio": 4.97,
    "bloques": {
-    "Izquierda": 11.82,
-    "Centro-izquierda": 35.4,
+    "Izquierda": 21.66,
+    "Centro-izquierda": 25.64,
     "Centro": 12.25,
     "Centro-derecha": 22.06,
     "Derecha": 16.64
@@ -78,12 +78,12 @@
   {
    "anio": 2021,
    "tipo": "diputados",
-   "eje_medio": 5.16,
+   "eje_medio": 5.08,
    "bloques": {
-    "Izquierda": 13.35,
-    "Centro-izquierda": 31.7,
-    "Centro": 4.62,
-    "Populista/Otro": 8.43,
+    "Izquierda": 19.59,
+    "Centro-izquierda": 26.27,
+    "Centro": 4.85,
+    "Populista/Otro": 11.23,
     "Centro-derecha": 14.46,
     "Derecha": 10.99,
     "Derecha radical": 11.18
@@ -92,10 +92,10 @@
   {
    "anio": 2025,
    "tipo": "diputados",
-   "eje_medio": 5.83,
+   "eje_medio": 5.73,
    "bloques": {
-    "Izquierda": 10.27,
-    "Centro-izquierda": 26.44,
+    "Izquierda": 17.0,
+    "Centro-izquierda": 20.97,
     "Centro": 7.05,
     "Populista/Otro": 11.99,
     "Centro-derecha": 10.72,
