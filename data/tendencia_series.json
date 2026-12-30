@@ -54,10 +54,10 @@
   {
    "anio": 2013,
    "tipo": "diputados",
-   "eje_medio": 5.16,
+   "eje_medio": 5.26,
    "bloques": {
-    "Izquierda": 20.95,
-    "Centro-izquierda": 22.79,
+    "Izquierda": 9.83,
+    "Centro-izquierda": 33.91,
     "Centro": 16.71,
     "Centro-derecha": 14.92,
     "Derecha": 21.31
@@ -66,10 +66,10 @@
   {
    "anio": 2017,
    "tipo": "diputados",
-   "eje_medio": 4.97,
+   "eje_medio": 5.06,
    "bloques": {
-    "Izquierda": 28.84,
-    "Centro-izquierda": 18.46,
+    "Izquierda": 19.08,
+    "Centro-izquierda": 28.23,
     "Centro": 12.25,
     "Centro-derecha": 22.06,
     "Derecha": 16.64
@@ -78,10 +78,10 @@
   {
    "anio": 2021,
    "tipo": "diputados",
-   "eje_medio": 5.08,
+   "eje_medio": 5.13,
    "bloques": {
-    "Izquierda": 31.5,
-    "Centro-izquierda": 14.36,
+    "Izquierda": 26.06,
+    "Centro-izquierda": 19.79,
     "Centro": 4.85,
     "Populista/Otro": 11.23,
     "Centro-derecha": 14.46,
@@ -92,10 +92,10 @@
   {
    "anio": 2025,
    "tipo": "diputados",
-   "eje_medio": 5.73,
+   "eje_medio": 5.78,
    "bloques": {
-    "Izquierda": 24.53,
-    "Centro-izquierda": 13.44,
+    "Izquierda": 19.06,
+    "Centro-izquierda": 18.91,
     "Centro": 7.05,
     "Populista/Otro": 11.99,
     "Centro-derecha": 10.72,

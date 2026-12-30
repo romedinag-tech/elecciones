@@ -37,8 +37,8 @@ function renderSerie(){
 }
 
 Promise.all([
-  fetch('data/tendencia_distritos.geojson?v=109').then(r=>r.json()),
-  fetch('data/tendencia_series.json?v=109').then(r=>r.json())
+  fetch('data/tendencia_distritos.geojson?v=110').then(r=>r.json()),
+  fetch('data/tendencia_series.json?v=110').then(r=>r.json())
 ]).then(([g,s])=>{ gj=g; series=s; draw(); });
 
 document.getElementById('anio').addEventListener('change', e=>{ anio=e.target.value; draw(); });
